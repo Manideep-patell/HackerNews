@@ -967,16 +967,16 @@
  },
  "2026-12-13": {
   "sample": 229,
-  "ai": 19,
+  "ai": 21,
   "llm": 1,
   "agent": 3,
   "automation": 0,
   "n8n": 0,
-  "rust": 3,
-  "python": 1,
+  "rust": 6,
+  "python": 2,
   "saas": 0,
-  "openai": 3,
-  "claude": 5,
+  "openai": 2,
+  "claude": 4,
   "startup": 1
  }
 }
