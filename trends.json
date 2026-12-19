@@ -1050,16 +1050,16 @@
   "startup": 0
  },
  "2026-12-19": {
-  "sample": 234,
-  "ai": 27,
-  "llm": 3,
-  "agent": 6,
+  "sample": 241,
+  "ai": 21,
+  "llm": 1,
+  "agent": 4,
   "automation": 0,
   "n8n": 0,
-  "rust": 4,
-  "python": 2,
+  "rust": 3,
+  "python": 1,
   "saas": 0,
-  "openai": 1,
+  "openai": 2,
   "claude": 4,
   "startup": 0
  }
