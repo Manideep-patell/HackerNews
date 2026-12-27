@@ -1162,17 +1162,17 @@
   "startup": 1
  },
  "2026-12-27": {
-  "sample": 238,
-  "ai": 25,
-  "llm": 1,
+  "sample": 239,
+  "ai": 23,
+  "llm": 0,
   "agent": 3,
   "automation": 0,
   "n8n": 0,
-  "rust": 3,
+  "rust": 4,
   "python": 0,
   "saas": 0,
-  "openai": 2,
+  "openai": 1,
   "claude": 2,
-  "startup": 0
+  "startup": 1
  }
 }
