@@ -1174,5 +1174,19 @@
   "openai": 1,
   "claude": 2,
   "startup": 1
+ },
+ "2026-12-28": {
+  "sample": 240,
+  "ai": 28,
+  "llm": 1,
+  "agent": 2,
+  "automation": 0,
+  "n8n": 0,
+  "rust": 4,
+  "python": 1,
+  "saas": 0,
+  "openai": 1,
+  "claude": 5,
+  "startup": 0
  }
 }
